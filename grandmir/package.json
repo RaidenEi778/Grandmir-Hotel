@@ -1,0 +1,28 @@
+{
+  "name": "grandmir-hotel-website",
+  "version": "1.0.0",
+  "description": "Grandmir — a five-star hotel landing page built around light, golden-hour aesthetics, and scroll-reveal storytelling.",
+  "private": true,
+  "scripts": {
+    "start": "live-server --port=5500 --open=/index.html",
+    "serve": "npx serve .",
+    "lint:css": "npx stylelint \"css/**/*.css\"",
+    "format": "npx prettier --write \"**/*.{html,css,js,md}\""
+  },
+  "keywords": [
+    "hotel",
+    "landing-page",
+    "hospitality",
+    "html5",
+    "css3",
+    "javascript"
+  ],
+  "author": "Grandmir Hotel",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "prettier": "^3.3.3",
+    "stylelint": "^16.9.0",
+    "stylelint-config-standard": "^36.0.1"
+  }
+}
